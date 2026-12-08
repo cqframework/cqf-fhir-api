@@ -1,6 +1,7 @@
 import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 
 plugins {
+    id("cqf.git-version")
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.spotless)
 }
