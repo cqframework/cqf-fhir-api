@@ -1,3 +1,3 @@
 plugins { id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0" }
 
-rootProject.name = "build-logic"
+rootProject.name = "cqf-fhir-api-build-logic"
