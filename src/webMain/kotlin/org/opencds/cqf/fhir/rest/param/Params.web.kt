@@ -19,8 +19,7 @@ actual open class TokenParam : IQueryParameterType {
     var system: String? = null
         private set
 
-    var value: String? = null
-        private set
+    private var value: String? = null
 
     var modifier: TokenParamModifier? = null
         private set
@@ -40,6 +39,8 @@ actual open class TokenParam : IQueryParameterType {
         this.modifier = modifier
         return this
     }
+
+    actual fun getValue(): String? = value
 
     actual fun setValue(value: String?): TokenParam {
         this.value = value

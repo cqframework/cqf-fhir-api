@@ -11,7 +11,3 @@ actual open class FhirContext {
 actual open class RuntimeSearchParam {
     actual open fun getName(): String = TODO()
 }
-
-class SimpleFhirVersion(private val version: FhirVersionEnum) : IFhirVersion {
-    override fun getVersion() = version
-}

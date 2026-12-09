@@ -33,6 +33,8 @@ expect open class TokenParam : IQueryParameterType {
     fun setModifier(modifier: TokenParamModifier): TokenParam
 
     fun setValue(value: String?): TokenParam
+
+    fun getValue(): String?
 }
 
 expect open class DateParam : IQueryParameterType {
