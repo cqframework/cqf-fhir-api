@@ -3,6 +3,7 @@ kotlin = "2.3.10"
 hapi = "9.0.0"
 junit = "5.10.2"
 spotless = "8.4.0"
+vanniktech-publish = "0.36.0"
 
 [libraries]
 hapi-fhir-bom = { module = "ca.uhn.hapi.fhir:hapi-fhir-bom", version.ref = "hapi" }
@@ -16,3 +17,4 @@ junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "jun
 [plugins]
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+vanniktech-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech-publish" }
