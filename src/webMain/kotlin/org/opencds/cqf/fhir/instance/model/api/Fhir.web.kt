@@ -22,6 +22,8 @@ actual interface IIdType : IPrimitiveType<String> {
 
 actual interface IBaseCoding : IBase
 
+actual interface IBaseBackboneElement : IBase
+
 actual interface IBaseOperationOutcome : IBase
 
 actual interface IBaseReference : ICompositeType {
@@ -43,6 +45,8 @@ actual interface IBaseExtension<T, U> : ICompositeType {
 
     actual fun getUrl(): String?
 }
+
+actual interface IBaseParameters : IBaseResource
 
 interface IBaseHasExtensions {
     fun getExtension(): List<IBaseExtension<*, *>>
