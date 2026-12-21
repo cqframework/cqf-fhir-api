@@ -26,6 +26,8 @@ expect interface IIdType : IPrimitiveType<String> {
 
 expect interface IBaseCoding : IBase
 
+expect interface IBaseBackboneElement : IBase
+
 expect interface IBaseOperationOutcome : IBase
 
 expect interface IBaseReference : ICompositeType {
@@ -47,3 +49,5 @@ expect interface IBaseExtension<T, U> : ICompositeType {
 
     fun getUrl(): String?
 }
+
+expect interface IBaseParameters : IBaseResource
