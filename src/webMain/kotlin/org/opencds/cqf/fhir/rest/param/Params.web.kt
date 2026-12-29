@@ -13,6 +13,8 @@ actual enum class TokenParamModifier {
 
 actual open class UriParam actual constructor(val value: String) : IQueryParameterType
 
+actual open class StringParam actual constructor(val value: String) : IQueryParameterType
+
 actual open class ReferenceParam actual constructor(val value: String) : IQueryParameterType
 
 actual open class TokenParam : IQueryParameterType {
