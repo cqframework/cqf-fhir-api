@@ -6,6 +6,8 @@ actual typealias TokenParamModifier = ca.uhn.fhir.rest.param.TokenParamModifier
 
 actual typealias UriParam = ca.uhn.fhir.rest.param.UriParam
 
+actual typealias StringParam = ca.uhn.fhir.rest.param.StringParam
+
 actual typealias ReferenceParam = ca.uhn.fhir.rest.param.ReferenceParam
 
 actual typealias TokenParam = ca.uhn.fhir.rest.param.TokenParam

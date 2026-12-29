@@ -19,6 +19,10 @@ expect open class UriParam : IQueryParameterType {
     constructor(value: String)
 }
 
+expect open class StringParam : IQueryParameterType {
+    constructor(value: String)
+}
+
 expect open class ReferenceParam : IQueryParameterType {
     constructor(value: String)
 }
